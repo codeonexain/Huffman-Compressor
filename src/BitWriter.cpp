@@ -32,7 +32,7 @@ void BitWriter::flush() {
 const std::vector<uint8_t>& BitWriter::getBuffer() const {
     return buffer_;
 }
-
+//abccc hello abccY/
 void BitWriter::writeToStream(std::ostream& os) {
     flush();
     for (uint8_t b : buffer_) os.put(static_cast<char>(b));
